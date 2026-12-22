@@ -1,0 +1,80 @@
+{
+  "repo": "dhammapada-in-lean",
+  "title": "Dhammapada in Lean",
+  "lib": "DhammapadaLean",
+  "site": "https://solarity-ai.github.io/dhammapada-in-lean/",
+  "lead": "The 423 verses of the Dhammapada in Pali and in English, pinned unchanged, with facts that Lean 4 proves about the book's own verse counts, the 37 aids to awakening, the 12-link chain and the monks' rules, and 48 cited readings side by side.",
+  "tradition": "Buddhism",
+  "books": [
+    {
+      "id": "dhp",
+      "name": "Dhammapada"
+    }
+  ],
+  "canon_text": "pali",
+  "texts": [
+    {
+      "id": "pali",
+      "name": "Pali, Mahasangiti edition",
+      "language": "pi",
+      "form": "codes",
+      "license": "Public domain (as SuttaCentral states)",
+      "source": "https://github.com/suttacentral/bilara-data"
+    },
+    {
+      "id": "muller",
+      "name": "F. Max Müller, 1881 (English)",
+      "language": "en",
+      "joined": [
+        "dhp 4:59",
+        "dhp 6:88",
+        "dhp 8:105",
+        "dhp 11:154",
+        "dhp 14:196",
+        "dhp 17:230",
+        "dhp 19:257",
+        "dhp 19:269",
+        "dhp 19:272"
+      ],
+      "license": "Public domain in the United States",
+      "source": "https://www.gutenberg.org/ebooks/2017"
+    }
+  ],
+  "schools": [
+    {
+      "id": "theravada",
+      "name": "Theravada"
+    },
+    {
+      "id": "dharmaguptaka",
+      "name": "Dharmaguptaka"
+    },
+    {
+      "id": "mulasarvastivada",
+      "name": "Mulasarvastivada"
+    }
+  ],
+  "topics": [
+    "mind",
+    "action",
+    "self",
+    "craving",
+    "path",
+    "monastic-life",
+    "liberation"
+  ],
+  "scripture_names": [
+    "Dhammapada",
+    "Dhamma",
+    "Buddha",
+    "sutta"
+  ],
+  "banned": [
+    "proves Buddhism",
+    "disproves Buddhism",
+    "the Buddha was wrong",
+    "contradiction in the Dhammapada",
+    "contradictions in the Dhammapada"
+  ],
+  "min_readings": 40
+}

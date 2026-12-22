@@ -1,0 +1,38 @@
+{
+ "proved": [
+  {
+   "claim": "The Pali text has 423 verses",
+   "theorem": "DhammapadaLean.canon_verses",
+   "file": "DhammapadaLean/generated/Texts.lean",
+   "headline": true
+  },
+  {
+   "claim": "Müller's English has the same chapters and verse numbers, with the 9 verses he joins to the verse before named",
+   "theorem": "DhammapadaLean.textMuller_matches",
+   "file": "DhammapadaLean/generated/Texts.lean",
+   "headline": true
+  },
+  {
+   "claim": "Every verse a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics",
+   "theorem": "DhammapadaLean.topics_ok",
+   "file": "DhammapadaLean/generated/Topics.lean",
+   "headline": true
+  },
+  {
+   "claim": "The repo holds 48 readings",
+   "theorem": "DhammapadaLean.reading_count",
+   "file": "DhammapadaLean/generated/Topics.lean",
+   "headline": true
+  }
+ ],
+ "not_proved": [
+  {
+   "claim": "Which school reads the text rightly",
+   "why": "Readings are shown side by side, with no verdict"
+  },
+  {
+   "claim": "That a paraphrase matches its source",
+   "why": "Lean cannot read the source; each reading links to it and waits for a 2nd reader"
+  }
+ ]
+}
