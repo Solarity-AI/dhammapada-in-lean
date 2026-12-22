@@ -108,6 +108,13 @@ class Files(unittest.TestCase):
         (self.dir / "note.md").write_text(f"There is an error in the {CONFIG['scripture_names'][0]}.\n", encoding="utf-8")
         self.assertEqual(self.check("tools/lint_words.py"), 1)
 
+    def test_the_words_of_a_pinned_text_are_not_judged(self):
+        word = "here" + "tic"  # in 2 parts, so that this file passes the check itself
+        self.change(self.dir / "docs/site.json", '"verse": "', f'"verse": "The {word} said \\"no\\". ')
+        self.assertEqual(self.check("tools/lint_words.py"), 0)
+        self.change(self.dir / "docs/site.json", '"claim": "', f'"claim": "The {word} said no. ')
+        self.assertEqual(self.check("tools/lint_words.py"), 1)
+
     def test_a_claim_without_its_theorem_fails(self):
         self.assertEqual(self.check("tools/gen_docs.py", "--check"), 0)
         self.change(self.dir / "data/claims.json", '"theorem": "', '"theorem": "Nowhere.no_such_')
