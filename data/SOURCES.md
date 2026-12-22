@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: LicenseRef-Solarity-AI-Use -->
 # Sources
 
-Each text is pinned: `tools/pin.py` compares its SHA-256 hash with this page and `data/SHA256SUMS`. `python3 data/fetch.py` downloads the 2 texts and the passages again and compares them with the pinned files.
+Every file is pinned: `tools/ci.d/pins.sh` compares its SHA-256 hash with this page, and `tools/pin.py` compares the texts with `data/SHA256SUMS` too. `python3 data/fetch.py` downloads the 2 texts and the passages again and compares them with the pinned files.
 
 | File | Text | Taken from | License | SHA-256 |
 | --- | --- | --- | --- | --- |

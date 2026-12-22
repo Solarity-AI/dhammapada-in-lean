@@ -13,8 +13,10 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import audit
+import config
 from config import CONFIG, ROOT
 
 
@@ -36,6 +38,18 @@ class Audit(unittest.TestCase):
     def test_axioms_are_read_across_lines(self):
         out = "'A.b' depends on axioms: [propext,\n Lean.ofReduceBool,\n Quot.sound]\n'A.c' does not depend on any axioms\n"
         self.assertEqual(audit.axioms(out), [("A.b", {"propext", "Lean.ofReduceBool", "Quot.sound"}), ("A.c", set())])
+
+
+class Chapters(unittest.TestCase):
+    def test_a_missing_chapter_must_be_named(self):
+        rows = [((0, 3, 1), "x"), ((0, 5, 1), "y")]
+        for skip, holds in ((["1-2", "4"], True), (["1-2"], False), ([], False)):
+            book = {"id": "a", "name": "A", "skip": skip}
+            with mock.patch.multiple(config, CONFIG={"books": [book], "texts": []}, BOOKS=["a"], load_text=lambda _: rows):
+                if holds:
+                    self.assertEqual(config.chapters("t"), {0: {1: (1, []), 2: (1, []), 3: (1, ["x"]), 4: (1, []), 5: (1, ["y"])}})
+                else:
+                    self.assertRaises(SystemExit, config.chapters, "t")
 
 
 class Files(unittest.TestCase):
