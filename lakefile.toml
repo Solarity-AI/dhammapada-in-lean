@@ -1,0 +1,12 @@
+name = "dhammapada-in-lean"
+defaultTargets = ["Scripture", "DhammapadaLean", "scripture"]
+
+[[lean_lib]]
+name = "Scripture"
+
+[[lean_lib]]
+name = "DhammapadaLean"
+
+[[lean_exe]]
+name = "scripture"
+root = "Main"
