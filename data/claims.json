@@ -1,34 +1,113 @@
 {
  "proved": [
   {
+   "claim": "The Dhammapada counts its own verses rightly: its closing verses name the 26 chapters in order, and each number they give is the number of verses the chapter has",
+   "theorem": "DhammapadaLean.own_count",
+   "file": "DhammapadaLean/Counts.lean",
+   "headline": true
+  },
+  {
+   "claim": "The 7 sets of teachings in DN 16 add up to 37: 4 + 4 + 4 + 5 + 5 + 7 + 8, each number read from the Pali sentence",
+   "theorem": "DhammapadaLean.seven_sets",
+   "file": "DhammapadaLean/Sets.lean",
+   "headline": true
+  },
+  {
+   "claim": "The chain of SN 12.1 runs through the same 12 links in both lists, as suffering arises and as it ends",
+   "theorem": "DhammapadaLean.same_chain",
+   "file": "DhammapadaLean/Chain.lean"
+  },
+  {
+   "claim": "If every step of SN 12.1 holds, both as suffering arises and as it ends, the 12 links are there together or not at all: ending any 1 of them ends all 12",
+   "theorem": "DhammapadaLean.stand_or_fall",
+   "file": "DhammapadaLean/Chain.lean",
+   "headline": true
+  },
+  {
+   "claim": "The monks' rule lists of 3 schools count 227, 250 and 258 rules, added up from their 8 classes",
+   "theorem": "DhammapadaLean.rule_totals",
+   "file": "DhammapadaLean/Rules.lean",
+   "headline": true
+  },
+  {
+   "claim": "The 3 schools differ in 2 of the 8 classes only: confession (92, 90 and 90) and training (75, 100 and 108)",
+   "theorem": "DhammapadaLean.two_classes_differ",
+   "file": "DhammapadaLean/Rules.lean"
+  },
+  {
+   "claim": "Without the training rules the 3 lists count 152, 150 and 150",
+   "theorem": "DhammapadaLean.without_training",
+   "file": "DhammapadaLean/Rules.lean"
+  },
+  {
+   "claim": "The total the closing verses give, 4 hundreds and 23, is the total of the text",
+   "theorem": "DhammapadaLean.book_total",
+   "file": "DhammapadaLean/Counts.lean"
+  },
+  {
+   "claim": "32 of the 41 verses of the last chapter end with the line \"that one I call a brahmin\": 385, 386, 391 and all from 395 to 423",
+   "theorem": "DhammapadaLean.refrain_verses",
+   "file": "DhammapadaLean/Counts.lean"
+  },
+  {
+   "claim": "The 12 links, read from the letters of SN 12.1, have the names the site shows",
+   "theorem": "DhammapadaLean.links_named",
+   "file": "DhammapadaLean/Chain.lean"
+  },
+  {
+   "claim": "The steps of the arising alone do not make the 12 links stand or fall together",
+   "theorem": "DhammapadaLean.arising_alone_is_weaker",
+   "file": "DhammapadaLean/Chain.lean"
+  },
+  {
    "claim": "The Pali text has 423 verses",
    "theorem": "DhammapadaLean.canon_verses",
-   "file": "DhammapadaLean/generated/Texts.lean",
-   "headline": true
+   "file": "DhammapadaLean/generated/Texts.lean"
   },
   {
    "claim": "Müller's English has the same chapters and verse numbers, with the 9 verses he joins to the verse before named",
    "theorem": "DhammapadaLean.textMuller_matches",
-   "file": "DhammapadaLean/generated/Texts.lean",
-   "headline": true
+   "file": "DhammapadaLean/generated/Texts.lean"
   },
   {
    "claim": "Every verse a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics",
    "theorem": "DhammapadaLean.topics_ok",
-   "file": "DhammapadaLean/generated/Topics.lean",
-   "headline": true
+   "file": "DhammapadaLean/generated/Topics.lean"
   },
   {
    "claim": "The repo holds 48 readings",
    "theorem": "DhammapadaLean.reading_count",
-   "file": "DhammapadaLean/generated/Topics.lean",
-   "headline": true
+   "file": "DhammapadaLean/generated/Topics.lean"
   }
  ],
  "not_proved": [
   {
    "claim": "Which school reads the text rightly",
    "why": "Readings are shown side by side, with no verdict"
+  },
+  {
+   "claim": "That the 12 links cause each other in life",
+   "why": "Lean checks the 2 lists and what follows from their steps, not the steps themselves"
+  },
+  {
+   "claim": "That \"with X as condition, Y\" means \"whenever X is there, Y is there\"",
+   "why": "It is 1 way to read the sutta, and the schools discuss it; the theorem names it as its assumption"
+  },
+  {
+   "claim": "That each school has 1 fixed number of rules",
+   "why": "Other published counts differ: 253 for the Mulasarvastivada list (with 112 training rules and 2 classes left out), 220 for the Theravada list (without the 7 ways to settle disputes)"
+  },
+  {
+   "claim": "That the 37 are 37 different qualities",
+   "why": "Some stand in more than 1 set, such as energy and mindfulness; 37 counts the places"
+  },
+  {
+   "claim": "That the class counts match the manuscripts",
+   "why": "They come from 3 published translations, named in data/SOURCES.md"
+  },
+  {
+   "claim": "That the Buddha spoke these words",
+   "why": "Lean checks the pinned edition, not the past"
   },
   {
    "claim": "That a paraphrase matches its source",

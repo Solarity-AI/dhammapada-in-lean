@@ -4,7 +4,68 @@
 "texts": [{"id": "pali", "name": "Pali, Mahasangiti edition", "language": "pi", "units": 423}, {"id": "muller", "name": "F. Max Müller, 1881 (English)", "language": "en", "units": 414}],
 "schools": [{"id": "theravada", "name": "Theravada"}, {"id": "dharmaguptaka", "name": "Dharmaguptaka"}, {"id": "mulasarvastivada", "name": "Mulasarvastivada"}],
 "tables": [
-
+{"id": "counts", "title": "The book counts its own verses", "note": "The closing verses of the Dhammapada say how many verses each chapter has. Lean reads the Pali number words and counts the verses of the pinned text.", "columns": ["Chapter", "Name", "Verses, as the closing verses say", "Verses in the text"], "rows": [
+["1", "Pairs", "20", "20"],
+["2", "Heedfulness", "12", "12"],
+["3", "The mind", "11", "11"],
+["4", "Flowers", "16", "16"],
+["5", "Fools", "16", "16"],
+["6", "The wise", "14", "14"],
+["7", "The arahants", "10", "10"],
+["8", "Thousands", "16", "16"],
+["9", "Evil", "13", "13"],
+["10", "The rod", "17", "17"],
+["11", "Old age", "11", "11"],
+["12", "The self", "10", "10"],
+["13", "The world", "12", "12"],
+["14", "The Buddha", "18", "18"],
+["15", "Happiness", "12", "12"],
+["16", "What is dear", "12", "12"],
+["17", "Anger", "14", "14"],
+["18", "Stains", "21", "21"],
+["19", "The just", "17", "17"],
+["20", "The path", "17", "17"],
+["21", "Miscellaneous", "16", "16"],
+["22", "Hell", "14", "14"],
+["23", "The elephant", "14", "14"],
+["24", "Craving", "26", "26"],
+["25", "The monk", "23", "23"],
+["26", "The brahmin", "41", "41"]
+]},
+{"id": "seven-sets", "title": "The 7 sets of DN 16, together 37", "note": "Later books call them the 37 aids to awakening. Lean reads each number from the Pali sentence. Some qualities, such as energy, stand in more than 1 set, so 37 counts places, not different qualities.", "columns": ["Set", "Pali", "Number"], "rows": [
+["Foundations of mindfulness", "satipaṭṭhānā", "4"],
+["Right efforts", "sammappadhānā", "4"],
+["Bases of power", "iddhipādā", "4"],
+["Faculties", "indriyāni", "5"],
+["Powers", "balāni", "5"],
+["Factors of awakening", "bojjhaṅgā", "7"],
+["The noble eightfold path", "aṭṭhaṅgiko maggo", "8"]
+]},
+{"id": "chain", "title": "The chain of 12 links", "note": "SN 12.1 goes through the links twice: how suffering arises, and how it ends. Both lists are the same 11 steps. If every step holds in both, the 12 links are there together or not at all.", "columns": ["Link", "Pali", "English", "Arises from", "Ends with the end of"], "rows": [
+["1", "avijjā", "ignorance", "nothing named", "nothing named"],
+["2", "saṅkhārā", "formations", "ignorance", "ignorance"],
+["3", "viññāṇa", "consciousness", "formations", "formations"],
+["4", "nāmarūpa", "name and form", "consciousness", "consciousness"],
+["5", "saḷāyatana", "the 6 sense bases", "name and form", "name and form"],
+["6", "phassa", "contact", "the 6 sense bases", "the 6 sense bases"],
+["7", "vedanā", "feeling", "contact", "contact"],
+["8", "taṇhā", "craving", "feeling", "feeling"],
+["9", "upādāna", "clinging", "craving", "craving"],
+["10", "bhava", "becoming", "clinging", "clinging"],
+["11", "jāti", "birth", "becoming", "becoming"],
+["12", "jarāmaraṇa", "old age and death", "birth", "birth"]
+]},
+{"id": "rules", "title": "The monks' rules in 3 schools", "note": "The numbers of the 8 classes come from the 3 translations named in the sources. Lean adds them up. Other lists give other totals; see what is not proven.", "columns": ["Class", "Pali", "Theravada", "Dharmaguptaka", "Mulasarvastivada"], "rows": [
+["Expulsion", "pārājika", "4", "4", "4"],
+["Meeting of the community", "saṅghādisesa", "13", "13", "13"],
+["Undecided cases", "aniyata", "2", "2", "2"],
+["Giving up an item", "nissaggiya", "30", "30", "30"],
+["Confession", "pācittiya", "92", "90", "90"],
+["Acknowledgment", "pāṭidesanīya", "4", "4", "4"],
+["Training", "sekhiya", "75", "100", "108"],
+["Settling disputes", "adhikaraṇasamatha", "7", "7", "7"],
+["All rules", "pātimokkha", "227", "250", "258"]
+]}
 ],
 "topics": [
 {"id": "mind", "title": "The mind that leads", "summary": "Readings of the verses that place mind before deeds and of the verses on guarding, taming and cleaning it.", "keyVerses": ["dhp 1:1", "dhp 1:2", "dhp 3:35", "dhp 3:40"], "readings": [
