@@ -27,7 +27,7 @@ def inClass (i : Nat) : List Nat := ruleCounts.map (·.2.getD i 0)
 /-- The classes where the 3 schools do not have the same number. -/
 def differing : List Nat := (List.range classes.length).filter fun i => (inClass i).any (· != (inClass i).headD 0)
 
-/-- **The schools differ in 2 of the 8 classes only**: confession (92, 90 and 90) and training (75, 100 and 108). -/
+/-- **The number of rules differs in 2 of the 8 classes only**: confession (92, 90 and 90) and training (75, 100 and 108). -/
 theorem two_classes_differ : differing = [4, 6] ∧ inClass 4 = [92, 90, 90] ∧ inClass 6 = [75, 100, 108] := by decide +kernel
 
 /-- Without the training rules, the lists count 152, 150 and 150. -/

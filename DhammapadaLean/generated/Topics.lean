@@ -17,7 +17,7 @@ open Scripture
 def schools : List School := [
   ⟨"theravada", "Theravada"⟩,
   ⟨"dharmaguptaka", "Dharmaguptaka"⟩,
-  ⟨"mulasarvastivada", "Mulasarvastivada"⟩]
+  ⟨"mulasarvastivada", "Sarvastivada and Mulasarvastivada"⟩]
 
 def topics : List Topic := [Mind.topic, Action.topic, Self.topic, Craving.topic, Path.topic, MonasticLife.topic, Liberation.topic]
 

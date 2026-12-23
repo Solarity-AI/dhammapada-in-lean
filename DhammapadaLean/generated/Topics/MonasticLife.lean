@@ -33,7 +33,7 @@ def readings : List Reading := [
     url := "https://canon.dharmapearls.net/01_agama/dirgha/DA_2.html",
     claim := "The Dirgha Agama, a parallel text that scholars trace to the Dharmaguptaka canon, treats the theme of this verse as everyday conduct. A dignified monk walks and stops at the right time, looks before he bends or stretches, and stays collected while eating, dressing, speaking and being quiet.",
     rules := [], check := .open },
-  { id := "mulasarvastivada-pratimoksha-monastic-life-live-restrained-under-the-law", verses := [⟨0, 14, 185⟩, ⟨0, 14, 184⟩], school := 2,
+  { id := "mulasarvastivada-pratimoksha-monastic-life-live-restrained-under-the-law", verses := [⟨0, 14, 185⟩], school := 2,
     scholar := "Mulasarvastivada Pratimoksha (tr. S. C. Vidyabhusana)", work := "So-sor-thar-pa (Tibetan Pratimoksha of the Mula-sarvastivada School), tr. Satis Chandra Vidyabhusana, 1915, SuttaCentral edition", locator := "Concluding verse 25",
     url := "https://www.dhammatalks.net/suttacentral/sc2016/sc/en/bo-mu-bu-pm.html",
     claim := "The monastic code of the Mulasarvastivada school ends with a parallel to this verse. It gives the teaching of the Buddhas as not blaming or injuring, living restrained under the law, eating moderately, sleeping and sitting alone, and dwelling on the highest thoughts.",
@@ -56,7 +56,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 
