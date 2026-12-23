@@ -47,7 +47,7 @@ def saidCounts : List (Nat × Nat) := readCounts countingLines [] 0
 /-- The verses of each chapter in the pinned Pali text. -/
 def foundCounts : List Nat := (textPaliCodes.headD []).map (·.2.length)
 
-/-- **The book counts its own verses rightly**: its closing verses name the 26 chapters in order, and each number is
+/-- **The book counts its own verses rightly** in the pinned edition: its closing verses name the 26 chapters in order, and each number is
     the number of verses the chapter has. -/
 theorem own_count : saidCounts = (List.range 26).zip foundCounts ∧ foundCounts.length = 26 := by decide +kernel
 

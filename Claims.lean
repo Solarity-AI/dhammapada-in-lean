@@ -14,9 +14,9 @@ import DhammapadaLean
 #print axioms DhammapadaLean.without_training
 #print axioms DhammapadaLean.book_total
 #print axioms DhammapadaLean.refrain_verses
-#print axioms DhammapadaLean.links_named
+#print axioms DhammapadaLean.paliNames_are_links
 #print axioms DhammapadaLean.arising_alone_is_weaker
-#print axioms DhammapadaLean.canon_verses
+#print axioms DhammapadaLean.textPali_count
 #print axioms DhammapadaLean.textMuller_matches
 #print axioms DhammapadaLean.topics_ok
 #print axioms DhammapadaLean.reading_count

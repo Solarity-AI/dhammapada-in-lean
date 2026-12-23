@@ -21,7 +21,7 @@ theorem chapterNames_length : chapterNames.length = chapterStems.length := by de
 def countTable : Table where
   id := "counts"
   title := "The book counts its own verses"
-  note := "The closing verses of the Dhammapada say how many verses each chapter has. Lean reads the Pali number words and counts the verses of the pinned text."
+  note := "The closing verses of the Dhammapada say how many verses each chapter has. Lean reads the Pali number words and counts the verses of the pinned edition. Not every edition has the same numbers; see what is not proven."
   columns := ["Chapter", "Name", "Verses, as the closing verses say", "Verses in the text"]
   rows := (List.range 26).map fun i =>
     [toString (i + 1), chapterNames.getD i "", toString (saidCounts.getD i (0, 0)).2, toString (foundCounts.getD i 0)]
@@ -36,7 +36,7 @@ def setTable : Table where
 def chainTable : Table where
   id := "chain"
   title := "The chain of 12 links"
-  note := "SN 12.1 goes through the links twice: how suffering arises, and how it ends. Both lists are the same 11 steps. If every step holds in both, the 12 links are there together or not at all."
+  note := "SN 12.1 goes through the links twice: how suffering arises, and how it ends. Both lists are the same 11 steps. Read each step as \"when the 1st is there, the 2nd is there\", and in the ending as \"when the 1st is not there, the 2nd is not there\": then the 12 links are there together or not at all."
   columns := ["Link", "Pali", "English", "Arises from", "Ends with the end of"]
   rows := (List.range 12).map fun i =>
     let before (lines : List Codes) := match (lines.map step).find? (fun s => s.2 == links.getD i []) with
@@ -47,7 +47,7 @@ def chainTable : Table where
 def ruleTable : Table where
   id := "rules"
   title := "The monks' rules in 3 schools"
-  note := "The numbers of the 8 classes come from the 3 translations named in the sources. Lean adds them up. Other lists give other totals; see what is not proven."
+  note := "The numbers of the 8 classes are typed in from the 3 translations named in the sources. Lean adds them up and compares them; it does not compare the rules themselves. Other counts give other totals; see what is not proven."
   columns := ["Class", "Pali"] ++ ruleCounts.map (·.1)
   rows := (List.range 8).map (fun i => let c := classes.getD i ("", ""); [c.2, c.1] ++ (inClass i).map toString)
     ++ [["All rules", "pātimokkha"] ++ ruleCounts.map fun r => toString (total r.2)]

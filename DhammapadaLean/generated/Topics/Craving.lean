@@ -9,7 +9,7 @@ open Scripture
 
 def readings : List Reading := [
   { id := "theravada-buddhaghosa-craving-cessation-of-origin", verses := [⟨0, 24, 338⟩], school := 0,
-    scholar := "Buddhaghosa", work := "Visuddhimagga (The Path of Purification), tr. Bhikkhu Nanamoli, BPS edition, 2011", locator := "Chapter XVI, The Truth of the Cessation of Suffering, 62",
+    scholar := "Buddhaghosa", work := "Visuddhimagga (The Path of Purification), tr. Bhikkhu Nanamoli, BPS edition, 2011", locator := "Chapter XVI, The Truth of the Cessation of Suffering, 62-63",
     url := "https://archive.org/download/Visuddhimagga-ThePathOfPurification/PathofPurification2011_djvu.txt",
     claim := "Buddhaghosa cites this verse to explain the third noble truth. Suffering ceases only when its origin, craving, ceases; for that reason, he says, the Buddha taught the end of suffering by teaching the end of its origin.",
     rules := [], check := .open },
@@ -56,7 +56,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 

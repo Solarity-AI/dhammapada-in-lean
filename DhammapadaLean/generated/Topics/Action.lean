@@ -31,7 +31,7 @@ def readings : List Reading := [
   { id := "mulasarvastivada-vasubandhu-action-more-than-volition", verses := [⟨0, 1, 1⟩, ⟨0, 1, 2⟩], school := 2,
     scholar := "Vasubandhu", work := "Abhidharmakosabhasyam, tr. Louis de La Vallee Poussin, English by Leo M. Pruden, 1991", locator := "Chapter 4, debate between Sarvastivadins and Sautrantikas on bodily action",
     url := "https://archive.org/download/abhidharmakosabhasyamvol2vasubandhupoussinpruden1991/Abhidharmakosabhasyam-Vol-2-Vasubandhu-Poussin-Pruden-1991_djvu.txt",
-    claim := "In the Abhidharmakosha, Vasubandhu records a debate on what an act is, the theme of these verses. The Sarvastivadins object to those who take bodily and vocal action to be volition only: that would leave no place for the informative act, which they hold to be matter by nature.",
+    claim := "In the Abhidharmakosha, Vasubandhu records a debate on what an act is, the theme of these verses. The Sarvastivadins object to those who take bodily and vocal action to be volition only: that would leave no place for the informative act, which they hold to be matter by nature. The other side replies that the volitions bearing on body and voice are themselves called bodily and vocal action.",
     rules := [], check := .open },
   { id := "mulasarvastivada-udanavarga-action-evil-deed-brings-trouble-to-the-doer", verses := [⟨0, 9, 127⟩], school := 2,
     scholar := "Udanavarga (tr. W. W. Rockhill)", work := "Udanavarga: A Collection of Verses from the Buddhist Canon, tr. W. Woodville Rockhill, 1883", locator := "Chapter IX, verse 5",
@@ -56,7 +56,7 @@ def topic : Topic where
   readings := readings
   tensions := tensions
 
-/-- Every cited verse exists, every reading can be followed, every tension names
+/-- Every cited verse exists, no 2 typed rules of a reading clash, every tension names
     2 readings of the topic, and each of the 3 schools is present. -/
 theorem topic_ok : topic.ok canon 3 = true := by decide +kernel
 

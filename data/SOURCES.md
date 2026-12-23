@@ -25,6 +25,16 @@ The rule counts:
 | Dharmaguptaka | The Pratimoksha of the Dharmagupta school, in Samuel Beal, A Catena of Buddhist Scriptures from the Chinese, 1871, [Internet Archive](https://archive.org/details/buddhistscriptur00bealuoft) |
 | Mulasarvastivada | The Tibetan Pratimoksha, translated by Satis Chandra Vidyabhusana, 1915, [dhammatalks.net](https://www.dhammatalks.net/suttacentral/sc2016/sc/en/bo-mu-bu-pm.html) |
 
+The numbers are typed in from these translations. In the Mulasarvastivada edition the headings, added by its SuttaCentral editor, number the training rules 1 to 108, but the closing words of the text say 112; this repo uses 108. Other published totals:
+
+- 253 for the Mulasarvastivada list: Samuel Beal, the same book, page 205 (for Tibet), and [Wikipedia, Vinaya](https://en.wikipedia.org/wiki/Vinaya). Both give the total only. 4 + 13 + 30 + 90 + 4 + 112, without the undecided cases and the ways to settle disputes, also adds up to 253; this sum is our own.
+
+- 220 for the Theravada list, without the 7 ways to settle disputes: Narada Thera, [note 5 to verse 185](https://archive.org/download/DhammapadaWithNotes/Dhammapada%20with%20notes_djvu.txt).
+
+The closing verses of the Dhammapada in other editions: by the [notes of Anandajoti Bhikkhu's edition](https://ancient-buddhist-texts.net/Buddhist-Texts/K2-Dhammapada-New/26-Brahmana.htm), the Thai edition gives other numbers for chapters 5, 12, 14, 20, 24 and 26, and the Pali Text Society edition leaves these verses out.
+
+For 2 collections the school comes from scholars, not from the text itself: the Dirgha Agama as Dharmaguptaka ([Dharma Pearls](https://canon.dharmapearls.net/01_agama/dirgha/index.html)) and the Udanavarga as Sarvastivada ([Wikipedia, Udanavarga](https://en.wikipedia.org/wiki/Udanavarga), after John Brough). Vasubandhu's Abhidharmakosha sums up the Sarvastivada Abhidharma and often criticizes it ([Wikipedia, Abhidharmakosha](https://en.wikipedia.org/wiki/Abhidharmako%C5%9Ba-bh%C4%81sya)), so it stands with the Sarvastivada works.
+
 A newer English translation by Bhikkhu Sujato is free to use (CC0). Its translator asks that it not be used in AI-derived technologies, so this repo leaves it out.
 
 Readings are our own paraphrases; each names its source and links to it in `data/readings/`.

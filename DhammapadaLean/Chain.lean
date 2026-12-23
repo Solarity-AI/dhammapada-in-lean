@@ -60,9 +60,9 @@ theorem all_or_none {α : Type} (P : α → Prop) : ∀ (l : List α), (∀ p �
       | inr m => exact ih z m b (by simp)
     exact (to_b x hx).trans (to_b y hy).symm
 
-/-- **The chain holds in both directions.** Read each step of the arising as "when the 1st is there, the 2nd is there",
+/-- **The 12 links stand or fall together.** Read each step of the arising as "when the 1st is there, the 2nd is there",
     and each step of the ending as "when the 1st is not there, the 2nd is not there". Then the 12 links are there
-    together or not at all: ending any 1 of them ends all 12. -/
+    together or not at all: when any 1 of them is not there, none is. It says nothing about before and after. -/
 theorem stand_or_fall (There : Word → Prop)
     (arises : ∀ s ∈ arisingLines.map step, There s.1 → There s.2)
     (ends : ∀ s ∈ ceasingLines.map step, ¬There s.1 → ¬There s.2) :

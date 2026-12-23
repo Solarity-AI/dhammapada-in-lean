@@ -20,12 +20,12 @@
   },
   {
    "id": "mulasarvastivada",
-   "name": "Mulasarvastivada"
+   "name": "Sarvastivada and Mulasarvastivada"
   }
  ],
  "proved": [
   {
-   "claim": "The Dhammapada counts its own verses rightly: its closing verses name the 26 chapters in order, and each number they give is the number of verses the chapter has",
+   "claim": "In the pinned Mahasangiti edition the Dhammapada counts its own verses rightly: its closing verses name the 26 chapters in order, and each number they give is the number of verses the chapter has",
    "theorem": "DhammapadaLean.own_count",
    "file": "DhammapadaLean/Counts.lean",
    "headline": true
@@ -42,19 +42,19 @@
    "file": "DhammapadaLean/Chain.lean"
   },
   {
-   "claim": "If every step of SN 12.1 holds, both as suffering arises and as it ends, the 12 links are there together or not at all: ending any 1 of them ends all 12",
+   "claim": "Read each step of SN 12.1 as \"when the 1st is there, the 2nd is there\", and in the ending as \"when the 1st is not there, the 2nd is not there\": then the 12 links are there together or not at all",
    "theorem": "DhammapadaLean.stand_or_fall",
    "file": "DhammapadaLean/Chain.lean",
    "headline": true
   },
   {
-   "claim": "The monks' rule lists of 3 schools count 227, 250 and 258 rules, added up from their 8 classes",
+   "claim": "The numbers of rules in the 8 classes, typed in from 3 published translations, add up to 227, 250 and 258 for the monks of 3 schools",
    "theorem": "DhammapadaLean.rule_totals",
    "file": "DhammapadaLean/Rules.lean",
    "headline": true
   },
   {
-   "claim": "The 3 schools differ in 2 of the 8 classes only: confession (92, 90 and 90) and training (75, 100 and 108)",
+   "claim": "In these 3 lists the number of rules differs in 2 of the 8 classes only: confession (92, 90 and 90) and training (75, 100 and 108)",
    "theorem": "DhammapadaLean.two_classes_differ",
    "file": "DhammapadaLean/Rules.lean"
   },
@@ -64,7 +64,7 @@
    "file": "DhammapadaLean/Rules.lean"
   },
   {
-   "claim": "The total the closing verses give, 4 hundreds and 23, is the total of the text",
+   "claim": "The total the closing verses give, 4 hundreds and 23, is the total of the pinned text",
    "theorem": "DhammapadaLean.book_total",
    "file": "DhammapadaLean/Counts.lean"
   },
@@ -74,8 +74,8 @@
    "file": "DhammapadaLean/Counts.lean"
   },
   {
-   "claim": "The 12 links, read from the letters of SN 12.1, have the names the site shows",
-   "theorem": "DhammapadaLean.links_named",
+   "claim": "The 12 links read from the letters of SN 12.1 are the 12 Pali names the site shows, compared without their last vowel; the English names are typed in",
+   "theorem": "DhammapadaLean.paliNames_are_links",
    "file": "DhammapadaLean/Chain.lean"
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "claim": "The Pali text has 423 verses",
-   "theorem": "DhammapadaLean.canon_verses",
+   "theorem": "DhammapadaLean.textPali_count",
    "file": "DhammapadaLean/generated/Texts.lean"
   },
   {
@@ -94,7 +94,7 @@
    "file": "DhammapadaLean/generated/Texts.lean"
   },
   {
-   "claim": "Every verse a reading cites exists, every reading's rules can be followed together, and all 3 schools are present in each of the 7 topics",
+   "claim": "Every verse a reading cites exists, and all 3 schools are present in each of the 7 topics",
    "theorem": "DhammapadaLean.topics_ok",
    "file": "DhammapadaLean/generated/Topics.lean"
   },
@@ -110,6 +110,10 @@
    "why": "Readings are shown side by side, with no verdict"
   },
   {
+   "claim": "That every edition counts its verses the same way",
+   "why": "The proof is about the pinned edition; the Thai edition gives other numbers for 6 of the 26 chapters, and the Pali Text Society edition leaves these closing verses out"
+  },
+  {
    "claim": "That the 12 links cause each other in life",
    "why": "Lean checks the 2 lists and what follows from their steps, not the steps themselves"
   },
@@ -118,8 +122,16 @@
    "why": "It is 1 way to read the sutta, and the schools discuss it; the theorem names it as its assumption"
   },
   {
+   "claim": "That the 12 links come or end at the same moment",
+   "why": "The theorem has no before and after; how the links lie in time is a question the schools discuss"
+  },
+  {
    "claim": "That each school has 1 fixed number of rules",
-   "why": "Other published counts differ: 253 for the Mulasarvastivada list (with 112 training rules and 2 classes left out), 220 for the Theravada list (without the 7 ways to settle disputes)"
+   "why": "Published counts differ: the Mulasarvastivada edition we counted numbers 108 training rules, but the closing words of the text say 112; other sources give 253 for that list (a total only) and 220 for the Theravada list (without the 7 ways to settle disputes)"
+  },
+  {
+   "claim": "That the 3 schools have the same rules in the other 6 classes",
+   "why": "Lean compares how many rules a class has, not what the rules say"
   },
   {
    "claim": "That the 37 are 37 different qualities",
