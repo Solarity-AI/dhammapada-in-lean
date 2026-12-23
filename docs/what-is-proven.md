@@ -20,7 +20,7 @@ Lean 4 checks every claim in the 1st table when `lake build` runs. Lean checks t
 | 32 of the 41 verses of the last chapter end with the line "that one I call a brahmin": 385, 386, 391 and all from 395 to 423 | `refrain_verses` | [DhammapadaLean/Counts.lean](../DhammapadaLean/Counts.lean) | proven |
 | The 12 links read from the letters of SN 12.1 are the 12 Pali names the site shows, compared without their last vowel; the English names are typed in | `paliNames_are_links` | [DhammapadaLean/Chain.lean](../DhammapadaLean/Chain.lean) | proven |
 | The steps of the arising alone do not make the 12 links stand or fall together | `arising_alone_is_weaker` | [DhammapadaLean/Chain.lean](../DhammapadaLean/Chain.lean) | proven |
-| The Pali text has 423 verses | `canon_verses` | [DhammapadaLean/generated/Texts.lean](../DhammapadaLean/generated/Texts.lean) | proven |
+| The Pali text has 423 verses | `textPali_count` | [DhammapadaLean/generated/Texts.lean](../DhammapadaLean/generated/Texts.lean) | proven |
 | Müller's English has the same chapters and verse numbers, with the 9 verses he joins to the verse before named | `textMuller_matches` | [DhammapadaLean/generated/Texts.lean](../DhammapadaLean/generated/Texts.lean) | proven |
 | Every verse a reading cites exists, and all 3 schools are present in each of the 7 topics | `topics_ok` | [DhammapadaLean/generated/Topics.lean](../DhammapadaLean/generated/Topics.lean) | proven |
 | The repo holds 48 readings | `reading_count` | [DhammapadaLean/generated/Topics.lean](../DhammapadaLean/generated/Topics.lean) | proven |

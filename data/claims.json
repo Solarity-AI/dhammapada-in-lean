@@ -61,7 +61,7 @@
   },
   {
    "claim": "The Pali text has 423 verses",
-   "theorem": "DhammapadaLean.canon_verses",
+   "theorem": "DhammapadaLean.textPali_count",
    "file": "DhammapadaLean/generated/Texts.lean"
   },
   {
