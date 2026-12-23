@@ -2,7 +2,7 @@
 
 # Dhammapada in Lean
 
-**Live site: https://solarity-ai.github.io/dhammapada-in-lean/**
+**Live demo:** https://solarity-ai.github.io/dhammapada-in-lean/
 
 The 423 verses of the Dhammapada in Pali and in English, pinned unchanged, with facts that Lean 4 (a proof language in which a machine checks every step) proves about the book's own verse counts, the 37 aids to awakening, the 12-link chain and the monks' rules. Beside them, 48 cited readings from Theravada, Dharmaguptaka and Mulasarvastivada sources on 7 topics.
 
@@ -29,23 +29,23 @@ It builds the proofs and runs every check. `bash start.sh --serve` also shows th
 ## What is proven, and what is not
 
 <!-- claims:start -->
-| Claim | Theorem | File |
-| --- | --- | --- |
-| The Dhammapada counts its own verses rightly: its closing verses name the 26 chapters in order, and each number they give is the number of verses the chapter has | `own_count` | [DhammapadaLean/Counts.lean](DhammapadaLean/Counts.lean) |
-| The 7 sets of teachings in DN 16 add up to 37: 4 + 4 + 4 + 5 + 5 + 7 + 8, each number read from the Pali sentence | `seven_sets` | [DhammapadaLean/Sets.lean](DhammapadaLean/Sets.lean) |
-| If every step of SN 12.1 holds, both as suffering arises and as it ends, the 12 links are there together or not at all: ending any 1 of them ends all 12 | `stand_or_fall` | [DhammapadaLean/Chain.lean](DhammapadaLean/Chain.lean) |
-| The monks' rule lists of 3 schools count 227, 250 and 258 rules, added up from their 8 classes | `rule_totals` | [DhammapadaLean/Rules.lean](DhammapadaLean/Rules.lean) |
+| Claim | Theorem | File | State |
+| --- | --- | --- | --- |
+| The Dhammapada counts its own verses rightly: its closing verses name the 26 chapters in order, and each number they give is the number of verses the chapter has | `own_count` | [DhammapadaLean/Counts.lean](DhammapadaLean/Counts.lean) | proven |
+| The 7 sets of teachings in DN 16 add up to 37: 4 + 4 + 4 + 5 + 5 + 7 + 8, each number read from the Pali sentence | `seven_sets` | [DhammapadaLean/Sets.lean](DhammapadaLean/Sets.lean) | proven |
+| If every step of SN 12.1 holds, both as suffering arises and as it ends, the 12 links are there together or not at all: ending any 1 of them ends all 12 | `stand_or_fall` | [DhammapadaLean/Chain.lean](DhammapadaLean/Chain.lean) | proven |
+| The monks' rule lists of 3 schools count 227, 250 and 258 rules, added up from their 8 classes | `rule_totals` | [DhammapadaLean/Rules.lean](DhammapadaLean/Rules.lean) | proven |
 
-| Not proven | Why |
-| --- | --- |
-| Which school reads the text rightly | Readings are shown side by side, with no verdict |
-| That the 12 links cause each other in life | Lean checks the 2 lists and what follows from their steps, not the steps themselves |
-| That "with X as condition, Y" means "whenever X is there, Y is there" | It is 1 way to read the sutta, and the schools discuss it; the theorem names it as its assumption |
-| That each school has 1 fixed number of rules | Other published counts differ: 253 for the Mulasarvastivada list (with 112 training rules and 2 classes left out), 220 for the Theravada list (without the 7 ways to settle disputes) |
-| That the 37 are 37 different qualities | Some stand in more than 1 set, such as energy and mindfulness; 37 counts the places |
-| That the class counts match the manuscripts | They come from 3 published translations, named in data/SOURCES.md |
-| That the Buddha spoke these words | Lean checks the pinned edition, not the past |
-| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader |
+| Claim | Why | State |
+| --- | --- | --- |
+| Which school reads the text rightly | Readings are shown side by side, with no verdict | not proven |
+| That the 12 links cause each other in life | Lean checks the 2 lists and what follows from their steps, not the steps themselves | not proven |
+| That "with X as condition, Y" means "whenever X is there, Y is there" | It is 1 way to read the sutta, and the schools discuss it; the theorem names it as its assumption | not proven |
+| That each school has 1 fixed number of rules | Other published counts differ: 253 for the Mulasarvastivada list (with 112 training rules and 2 classes left out), 220 for the Theravada list (without the 7 ways to settle disputes) | not proven |
+| That the 37 are 37 different qualities | Some stand in more than 1 set, such as energy and mindfulness; 37 counts the places | not proven |
+| That the class counts match the manuscripts | They come from 3 published translations, named in data/SOURCES.md | not proven |
+| That the Buddha spoke these words | Lean checks the pinned edition, not the past | not proven |
+| That a paraphrase matches its source | Lean cannot read the source; each reading links to it and waits for a 2nd reader | not proven |
 
 All 15 claims with their proofs: [docs/what-is-proven.md](docs/what-is-proven.md).
 <!-- claims:end -->
